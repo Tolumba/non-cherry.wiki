@@ -1,6 +1,6 @@
 ## "Changes you made may not be saved."- modal popup, while trying to save a post/page.
 
-Appears if you use __Power Builder__ and __Toolset Types__ simultaneously.
+Appears if you use __Power Builder__ and __Toolset Types's__ fields simultaneously.
 
 _Bouth plugins use __jquery.validate__-plugin._
 
